@@ -1,0 +1,40 @@
+{
+    "name": "psc-acme/middleware-auth",
+    "description": "Package middleware-auth for psc-acme organization",
+    "type": "library",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Philipp Scheit",
+            "email": "p.scheit@packagist.com"
+        }
+    ],
+    "autoload": {
+        "psr-4": {
+            "PscAcme\\MiddlewareAuth\\": "src/"
+        }
+    },
+    "require": {
+        "php": ">=8.3",
+        "firebase/php-jwt": "^6.0",
+        "psr/event-dispatcher": "^1.0",
+        "doctrine/orm": "^3.0",
+        "symfony/event-dispatcher": "^7.0",
+        "ramsey/uuid": "^4.0",
+        "psr/log": "^3.0"
+    },
+    "require-dev": {
+        "mockery/mockery": "^1.6"
+    },
+    "minimum-stability": "stable",
+    "config": {
+        "secure-http": false
+    },
+    "repositories": {
+        "private-packagist": {
+            "type": "composer",
+            "url": "http://repo.packagist.com.lo/psc-acme/"
+        },
+        "packagist.org": false
+    }
+}
